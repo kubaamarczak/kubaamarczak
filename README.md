@@ -5,7 +5,7 @@ located in germany
 
 ### statistical methods
 
-&nbsp;&nbsp;⁍&nbsp;&nbsp; **core:** parametric, nonparametric & robust statistics \
+&nbsp;&nbsp;⁍&nbsp;&nbsp; **core:** parametric, nonparametric & robust statistics, coding, maths \
 &nbsp;&nbsp;⁍&nbsp;&nbsp; **modeling:** regression, classification, evaluation 
 
 ### tech stack
