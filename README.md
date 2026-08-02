@@ -1,39 +1,28 @@
-# Hi, I'm Jakub 👋
+## jakub marczak
 
-🎓 Data Science Student  
-📍 Germany  
+data science & statistics student @ tu dortmund \
+located in germany
 
----
+### statistical methods
 
-## 🚀 About Me
+&nbsp;&nbsp;⁍&nbsp;&nbsp; **core:** parametric, nonparametric & robust statistics \
+&nbsp;&nbsp;⁍&nbsp;&nbsp; **modeling:** regression, classification, evaluation 
 
-- Currently studying Data Science with a focus on applied data science and real-world problem solving
-- Building real-world projects to apply statistical and ML concepts  
-- Interested in data-driven decision making and model evaluation
+### tech stack
 
----
+![R](https://img.shields.io/badge/r-1c4d7a.svg?style=flat&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/python-24476b.svg?style=flat&logo=python&logoColor=ffdd54)
+![Postgres](https://img.shields.io/badge/postgres-224866.svg?style=flat&logo=postgresql&logoColor=white)
+![Kotlin](https://img.shields.io/badge/kotlin-4d359e.svg?style=flat&logo=kotlin&logoColor=white)
 
-## 🧠 Skills
+### projects
 
-- **Programming:** Python (pandas, NumPy, scikit-learn), R
-- **Visualization:** Python (matplotlib, seaborn), R (ggplot)
-- **Machine Learning:** Classification, Regression, Model Evaluation 
+> [![music elt pipeline](https://img.shields.io/badge/music%20elt%20pipeline-view%20repo-181717?logo=github&logoColor=white)](https://github.com/kubaamarczak/music-elt-pipeline) \
+> [![music recommendation system](https://img.shields.io/badge/music%20recommendation%20system-view%20repo-181717?logo=github&logoColor=white)](https://github.com/kubaamarczak/music-elt-pipeline) \
+> [![statistical case studies](https://img.shields.io/badge/statistical%20case%20studies-view%20repo-181717?logo=github&logoColor=white)](https://github.com/kubaamarczak/music-elt-pipeline)
 
----
+### contact
 
-## 📂 Projects
-
-- 🎵 **Music Recommendation System**  
-  Content-based recommender using k nearest neighbors and audio features  
-
-- 📈 **House Price Prediction System**  
-  Machine learning pipeline with focus on predictive power and model optimization
-
-- 🩺 **Diabetes Prediction System**  
-  Machine learning pipeline with focus on recall and model optimization 
-
----
-
-## 📫 Contact
-
-- GitHub: kubaamarczak
+[![portfolio](https://img.shields.io/badge/portfolio-000000?logo=github&logoColor=white)](https://kubaamarczak.github.io)
+[![linkedin](https://img.shields.io/badge/linkedin-004d75?logo=linkedin&logoColor=white)](https://linkedin.com/in/dein-handle)
+[![email](https://img.shields.io/badge/email-982b22?logo=maildotru&logoColor=white)](mailto:kubam1815@gmail.com)
