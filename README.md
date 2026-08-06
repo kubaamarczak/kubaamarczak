@@ -1,7 +1,6 @@
 ## jakub marczak
 
-data science & statistics student @ tu dortmund \
-located in germany
+data science & statistics student @ tu dortmund | germany
 
 ### statistical methods
 
