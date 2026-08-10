@@ -22,6 +22,5 @@ data science & statistics student @ tu dortmund | germany
 
 ### contact
 
-[![portfolio](https://img.shields.io/badge/portfolio-000000?logo=github&logoColor=white)](https://kubaamarczak.github.io)
 [![linkedin](https://img.shields.io/badge/linkedin-004d75?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakub-marczak-07ab083b7?trk=contact-info)
 [![email](https://img.shields.io/badge/email-982b22?logo=maildotru&logoColor=white)](mailto:kubam1815@gmail.com)
