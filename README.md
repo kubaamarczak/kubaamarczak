@@ -18,6 +18,7 @@ data science & statistics student @ tu dortmund | germany
 
 > [![music elt pipeline](https://img.shields.io/badge/music%20elt%20pipeline-view%20repo-181717?logo=github&logoColor=white)](https://github.com/kubaamarczak/music-elt-pipeline) \
 > [![statistical case studies](https://img.shields.io/badge/statistical%20case%20studies-view%20repo-181717?logo=github&logoColor=white)](https://github.com/kubaamarczak/case-studies-1) \
+> [![air quality analysis](https://img.shields.io/badge/air%20quality%20analysis-view%20repo-181717?logo=github&logoColor=white)](https://github.com/kubaamarczak/cologne-air-quality) \
 > [![music recommendation system](https://img.shields.io/badge/music%20recommendation%20system-view%20repo-181717?logo=github&logoColor=white)](https://github.com/kubaamarczak/music-recommendation-system) 
 
 ### contact
